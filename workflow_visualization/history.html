@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History System Workflow</title>
+    <link rel="stylesheet" href="detail.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🔍 History System Workflow</h1>
+        <p>File Connections & Data Flow</p>
+        <a href="index.html" class="back-button">← Back to Main Workflow</a>
+    </header>
+    
+    <main class="history-container">
+        <!-- File Connection Diagram -->
+        <section class="diagram-section">
+            <h2>📁 File System Architecture</h2>
+            <div class="mermaid">
+graph TD
+    A[👤 User Request] --> B[core/views.py]
+    B --> C[history() function]
+    C --> D[core/models.py]
+    D --> E[DetectionLog Model]
+    E --> F[Database Query]
+    F --> G[Filter & Paginate]
+    G --> H[template/history.html]
+    H --> I[📊 Rendered History Page]
+    
+    J[core/utils.py] --> K[log_detection_activity()]
+    K --> E
+    
+    L[AI Analysis Results] --> M[demo_deepfake_detection()]
+    M --> K
+    
+    N[Voice Analysis] --> O[demo_voice_authentication()]
+    O --> K
+    
+    P[Fraud Detection] --> Q[demo_fraud_detection()]
+    Q --> K
+    
+    R[OTP Verification] --> S[demo_otp_verification()]
+    S --> K
+    
+    style A fill:#3b82f6,stroke:#1d4ed8,color:#fff
+    style B fill:#10b981,stroke:#047857,color:#fff
+    style C fill:#f59e0b,stroke:#d97706,color:#fff
+    style D fill:#8b5cf6,stroke:#7c3aed,color:#fff
+    style E fill:#ec4899,stroke:#be185d,color:#fff
+    style I fill:#06b6d4,stroke:#0891b2,color:#fff
+            </div>
+        </section>
+
+        <!-- Data Flow Process -->
+        <section class="diagram-section">
+            <h2>🔄 Data Flow Process</h2>
+            <div class="mermaid">
+sequenceDiagram
+    participant U as User
+    participant V as views.py
+    participant M as models.py
+    participant DB as Database
+    participant T as template/history.html
+    
+    U->>V: GET /history/
+    V->>V: history() function
+    V->>M: DetectionLog.objects.all()
+    M->>DB: SELECT * FROM detection_logs
+    DB->>M: Return records
+    M->>V: QuerySet results
+    V->>V: Apply filters & pagination
+    V->>T: render(request, 'history.html', context)
+    T->>U: Rendered HTML page
+    
+    Note over U,T: Shows all detection activities with statistics
+            </div>
+        </section>
+
+        <!-- Key Files Information -->
+        <section class="files-info">
+            <h2>📂 Key Project Files</h2>
+            <div class="file-grid">
+                <div class="file-card">
+                    <h3>🐍 core/views.py</h3>
+                    <p><strong>Function:</strong> <code>history(request)</code></p>
+                    <p>Handles HTTP requests, applies filters, calculates statistics, and renders the history page with detection logs.</p>
+                    <div class="code-snippet">
+                        <pre><code>def history(request):
+    logs = DetectionLog.objects.all()
+    # Apply filters...
+    total_scans = logs.count()
+    return render(request, 'history.html', context)</code></pre>
+                    </div>
+                </div>
+
+                <div class="file-card">
+                    <h3>📊 core/models.py</h3>
+                    <p><strong>Model:</strong> <code>DetectionLog</code></p>
+                    <p>Database model storing all detection activities with fields like analysis_type, result, confidence, timestamp.</p>
+                    <div class="code-snippet">
+                        <pre><code>class DetectionLog(models.Model):
+    analysis_type = models.CharField(max_length=20)
+    result = models.CharField(max_length=20)
+    confidence = models.FloatField()
+    timestamp = models.DateTimeField()</code></pre>
+                    </div>
+                </div>
+
+                <div class="file-card">
+                    <h3>🛠️ core/utils.py</h3>
+                    <p><strong>Function:</strong> <code>log_detection_activity()</code></p>
+                    <p>Utility function that creates new DetectionLog entries when analysis is performed.</p>
+                    <div class="code-snippet">
+                        <pre><code>def log_detection_activity(user, analysis_type, 
+                          result, confidence):
+    DetectionLog.objects.create(
+        user=user, analysis_type=analysis_type,
+        result=result, confidence=confidence
+    )</code></pre>
+                    </div>
+                </div>
+
+                <div class="file-card">
+                    <h3>🎨 template/history.html</h3>
+                    <p><strong>Template:</strong> Django HTML Template</p>
+                    <p>Frontend template that displays the history data in a user-friendly table format with statistics.</p>
+                    <div class="code-snippet">
+                        <pre><code>&lt;h1&gt;Security History&lt;/h1&gt;
+&lt;p&gt;Total Scans: {{ total_scans }}&lt;/p&gt;
+{% for log in page_obj %}
+  &lt;tr&gt;{{ log.analysis_type }}&lt;/tr&gt;
+{% endfor %}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Dashboard -->
+        <section class="stats-section">
+            <h2>📈 Sample History Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">1,247</div>
+                    <div class="stat-label">Total Scans</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">892</div>
+                    <div class="stat-label">Authentic Content</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">23</div>
+                    <div class="stat-label">Deepfakes Detected</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">97.8%</div>
+                    <div class="stat-label">Accuracy Rate</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            themeVariables: {
+                primaryColor: '#3b82f6',
+                primaryTextColor: '#ffffff',
+                primaryBorderColor: '#1d4ed8',
+                lineColor: '#64748b',
+                sectionBkgColor: '#f8fafc',
+                altSectionBkgColor: '#ffffff',
+                gridColor: '#e2e8f0'
+            }
+        });
+    </script>
+</body>
+</html>

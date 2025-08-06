@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive Security Report</title>
+    <link rel="stylesheet" href="detail.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>📊 Comprehensive Security Report</h1>
+        <p>AI-Powered Security Analysis Dashboard</p>
+        <a href="index.html" class="back-button">← Back to Main Workflow</a>
+    </header>
+    
+    <main class="report-container">
+        <!-- Report Header -->
+        <section class="report-header">
+            <div class="report-meta">
+                <h2>Security Analysis Report</h2>
+                <div class="report-info">
+                    <span><strong>Generated:</strong> January 15, 2025 - 14:30 UTC</span>
+                    <span><strong>Period:</strong> Last 30 Days</span>
+                    <span><strong>Status:</strong> <span class="status-active">ACTIVE MONITORING</span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Executive Summary -->
+        <section class="executive-summary">
+            <h3>🎯 Executive Summary</h3>
+            <div class="summary-grid">
+                <div class="summary-card high-priority">
+                    <h4>Security Threats Detected</h4>
+                    <div class="metric">47</div>
+                    <p>12% increase from last month</p>
+                </div>
+                <div class="summary-card medium-priority">
+                    <h4>Deepfake Attempts</h4>
+                    <div class="metric">23</div>
+                    <p>89% successfully blocked</p>
+                </div>
+                <div class="summary-card low-priority">
+                    <h4>Voice Cloning Detected</h4>
+                    <div class="metric">8</div>
+                    <p>100% accuracy rate</p>
+                </div>
+                <div class="summary-card neutral">
+                    <h4>Fraud Prevention</h4>
+                    <div class="metric">$127K</div>
+                    <p>Potential losses prevented</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="chart-container">
+                <h3>📈 Threat Detection Over Time</h3>
+                <canvas id="threatChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>🛡️ Detection Types Distribution</h3>
+                <canvas id="detectionChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Detailed Analysis -->
+        <section class="detailed-analysis">
+            <h3>🔍 Detailed Analysis</h3>
+            
+            <div class="analysis-section">
+                <h4>🎭 Deepfake Detection Results</h4>
+                <div class="analysis-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>File Type</th>
+                                <th>Detection Model</th>
+                                <th>Confidence</th>
+                                <th>Result</th>
+                                <th>Action Taken</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="threat-detected">
+                                <td>2025-01-15 13:45</td>
+                                <td>Video (MP4)</td>
+                                <td>Enhanced CNN</td>
+                                <td>94.7%</td>
+                                <td>Deepfake</td>
+                                <td>Blocked & Logged</td>
+                            </tr>
+                            <tr class="safe">
+                                <td>2025-01-15 12:30</td>
+                                <td>Image (JPG)</td>
+                                <td>XGBoost</td>
+                                <td>87.2%</td>
+                                <td>Authentic</td>
+                                <td>Approved</td>
+                            </tr>
+                            <tr class="threat-detected">
+                                <td>2025-01-15 11:15</td>
+                                <td>Video (AVI)</td>
+                                <td>Random Forest</td>
+                                <td>91.3%</td>
+                                <td>Deepfake</td>
+                                <td>Quarantined</td>
+                            </tr>
+                            <tr class="safe">
+                                <td>2025-01-15 10:22</td>
+                                <td>Image (PNG)</td>
+                                <td>SVM</td>
+                                <td>78.9%</td>
+                                <td>Authentic</td>
+                                <td>Approved</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="analysis-section">
+                <h4>🎙️ Voice Authentication Log</h4>
+                <div class="voice-analysis">
+                    <div class="voice-metrics">
+                        <div class="metric-box">
+                            <span class="metric-label">Voice Samples Analyzed</span>
+                            <span class="metric-value">342</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-label">Clone Detection Rate</span>
+                            <span class="metric-value">98.4%</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-label">Average Processing Time</span>
+                            <span class="metric-value">1.7s</span>
+                        </div>
+                    </div>
+                    <div class="recent-detections">
+                        <h5>Recent Voice Clone Detections:</h5>
+                        <ul>
+                            <li><span class="time">13:22</span> - Synthetic voice detected (Confidence: 96.8%)</li>
+                            <li><span class="time">12:45</span> - Voice cloning attempt blocked (Confidence: 89.1%)</li>
+                            <li><span class="time">11:30</span> - Authentic voice verified (Confidence: 92.3%)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Recommendations -->
+        <section class="recommendations">
+            <h3>💡 Security Recommendations</h3>
+            <div class="recommendation-grid">
+                <div class="recommendation-card priority-high">
+                    <h4>🚨 High Priority</h4>
+                    <p>Increase monitoring frequency for video uploads during peak hours (12-14:00) when deepfake attempts are highest.</p>
+                </div>
+                <div class="recommendation-card priority-medium">
+                    <h4>⚠️ Medium Priority</h4>
+                    <p>Consider implementing additional voice biometric layers for transactions exceeding $50,000.</p>
+                </div>
+                <div class="recommendation-card priority-low">
+                    <h4>ℹ️ Low Priority</h4>
+                    <p>Update training datasets with latest deepfake samples to maintain detection accuracy above 95%.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Performance -->
+        <section class="performance-metrics">
+            <h3>⚡ System Performance Metrics</h3>
+            <div class="performance-grid">
+                <div class="perf-metric">
+                    <div class="perf-label">Average Response Time</div>
+                    <div class="perf-value">847ms</div>
+                    <div class="perf-status good">Excellent</div>
+                </div>
+                <div class="perf-metric">
+                    <div class="perf-label">System Uptime</div>
+                    <div class="perf-value">99.97%</div>
+                    <div class="perf-status good">Optimal</div>
+                </div>
+                <div class="perf-metric">
+                    <div class="perf-label">Detection Accuracy</div>
+                    <div class="perf-value">94.2%</div>
+                    <div class="perf-status good">High</div>
+                </div>
+                <div class="perf-metric">
+                    <div class="perf-label">False Positive Rate</div>
+                    <div class="perf-value">2.1%</div>
+                    <div class="perf-status good">Low</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Threat Detection Over Time Chart
+        const threatCtx = document.getElementById('threatChart').getContext('2d');
+        new Chart(threatCtx, {
+            type: 'line',
+            data: {
+                labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+                datasets: [{
+                    label: 'Deepfake Detections',
+                    data: [12, 19, 8, 15],
+                    borderColor: '#ef4444',
+                    backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                    tension: 0.4
+                }, {
+                    label: 'Voice Clone Detections',
+                    data: [5, 8, 3, 6],
+                    borderColor: '#f59e0b',
+                    backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                    tension: 0.4
+                }, {
+                    label: 'Fraud Attempts',
+                    data: [8, 12, 6, 10],
+                    borderColor: '#8b5cf6',
+                    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Security Threats Detected Over Time'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Detection Types Distribution Chart
+        const detectionCtx = document.getElementById('detectionChart').getContext('2d');
+        new Chart(detectionCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Deepfake Detection', 'Voice Authentication', 'Fraud Prevention', 'OTP Verification'],
+                datasets: [{
+                    data: [35, 25, 25, 15],
+                    backgroundColor: [
+                        '#ef4444',
+                        '#f59e0b',
+                        '#8b5cf6',
+                        '#10b981'
+                    ],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Detection Types Distribution'
+                    },
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

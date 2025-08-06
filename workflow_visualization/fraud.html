@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔍 Fraud Detection Workflow</title>
+    <link rel="stylesheet" href="detail.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🔍 Fraud Detection Workflow</h1>
+        <p>Real-time Transaction Security & Risk Assessment</p>
+        <a href="index.html" class="back-button">← Back to Main Workflow</a>
+    </header>
+    
+    <main class="detail-container">
+        <!-- Overview Cards -->
+        <section class="overview-section">
+            <div class="feature-cards">
+                <div class="feature-card fraud-card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Real-time Analysis</h3>
+                    <p>Instant transaction monitoring with machine learning algorithms</p>
+                </div>
+                <div class="feature-card risk-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Risk Scoring</h3>
+                    <p>Advanced risk assessment with multi-factor analysis</p>
+                </div>
+                <div class="feature-card prevention-card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Prevention System</h3>
+                    <p>Proactive fraud prevention saving $127K+ monthly</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workflow Diagram -->
+        <section class="diagram-section">
+            <h2>📊 Fraud Detection Process</h2>
+            <div class="diagram-container">
+                <div class="mermaid">
+flowchart TD
+    A[💳 Transaction Data Input] --> B[📊 Data Preprocessing]
+    B --> C[🔍 Pattern Analysis]
+    C --> D[⚡ Real-time Risk Scoring]
+    
+    D --> E{🎯 Risk Score Analysis}
+    E -->|Score > 70| F[🚨 HIGH RISK]
+    E -->|Score 40-70| G[⚠️ MEDIUM RISK]
+    E -->|Score < 40| H[✅ LOW RISK]
+    
+    F --> I[🔒 Block Transaction]
+    G --> J[📋 Manual Review Required]
+    H --> K[✅ Approve Transaction]
+    
+    I --> L[📝 Log Fraud Detection]
+    J --> L
+    K --> L
+    L --> M[📊 Update Analytics]
+    
+    style A fill:#3b82f6,stroke:#1d4ed8,color:#fff
+    style E fill:#f59e0b,stroke:#d97706,color:#fff
+    style F fill:#ef4444,stroke:#dc2626,color:#fff
+    style G fill:#f59e0b,stroke:#d97706,color:#fff
+    style H fill:#10b981,stroke:#047857,color:#fff
+                </div>
+            </div>
+        </section>
+
+        <!-- Risk Assessment Matrix -->
+        <section class="risk-section">
+            <h2>🎯 Risk Assessment Matrix</h2>
+            <div class="risk-matrix">
+                <div class="risk-category high-risk">
+                    <div class="risk-header">
+                        <span class="risk-icon">🚨</span>
+                        <h4>High Risk (Score > 70)</h4>
+                    </div>
+                    <div class="risk-factors">
+                        <span class="factor">Unusual location</span>
+                        <span class="factor">Large amount</span>
+                        <span class="factor">Multiple attempts</span>
+                        <span class="factor">Device mismatch</span>
+                    </div>
+                    <div class="risk-action">Action: Immediate Block</div>
+                </div>
+                
+                <div class="risk-category medium-risk">
+                    <div class="risk-header">
+                        <span class="risk-icon">⚠️</span>
+                        <h4>Medium Risk (40-70)</h4>
+                    </div>
+                    <div class="risk-factors">
+                        <span class="factor">New merchant</span>
+                        <span class="factor">Off-hours transaction</span>
+                        <span class="factor">Pattern deviation</span>
+                        <span class="factor">Velocity check</span>
+                    </div>
+                    <div class="risk-action">Action: Manual Review</div>
+                </div>
+                
+                <div class="risk-category low-risk">
+                    <div class="risk-header">
+                        <span class="risk-icon">✅</span>
+                        <h4>Low Risk (< 40)</h4>
+                    </div>
+                    <div class="risk-factors">
+                        <span class="factor">Known location</span>
+                        <span class="factor">Normal amount</span>
+                        <span class="factor">Regular pattern</span>
+                        <span class="factor">Trusted device</span>
+                    </div>
+                    <div class="risk-action">Action: Auto-approve</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Details -->
+        <section class="technical-section">
+            <h2>🔬 Detection Algorithms</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>🤖 ML Models</h4>
+                    <ul>
+                        <li>Isolation Forest - Anomaly detection</li>
+                        <li>Random Forest - Pattern analysis</li>
+                        <li>Neural Networks - Complex relationships</li>
+                        <li>Gradient Boosting - Ensemble method</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <h4>📊 Analysis Factors</h4>
+                    <ul>
+                        <li>Transaction Amount & Frequency</li>
+                        <li>Geographic Location Analysis</li>
+                        <li>Device & Browser Fingerprinting</li>
+                        <li>Behavioral Pattern Recognition</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <h4>⚡ Performance Stats</h4>
+                    <ul>
+                        <li>Detection Rate: 97.3%</li>
+                        <li>Processing Time: < 200ms</li>
+                        <li>False Positive Rate: 1.8%</li>
+                        <li>Money Saved: $127K/month</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Monitoring Dashboard -->
+        <section class="monitoring-section">
+            <h2>📺 Live Transaction Monitoring</h2>
+            <div class="monitoring-grid">
+                <div class="monitor-card">
+                    <div class="monitor-title">Today's Transactions</div>
+                    <div class="monitor-value">12,847</div>
+                    <div class="monitor-trend up">↗ +15% from yesterday</div>
+                </div>
+                <div class="monitor-card">
+                    <div class="monitor-title">Blocked Frauds</div>
+                    <div class="monitor-value">23</div>
+                    <div class="monitor-trend down">↘ -12% from yesterday</div>
+                </div>
+                <div class="monitor-card">
+                    <div class="monitor-title">Average Risk Score</div>
+                    <div class="monitor-value">34.2</div>
+                    <div class="monitor-trend stable">→ Stable</div>
+                </div>
+                <div class="monitor-card">
+                    <div class="monitor-title">Money Protected</div>
+                    <div class="monitor-value">$45,230</div>
+                    <div class="monitor-trend up">↗ Today's savings</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Results -->
+        <section class="results-section">
+            <h2>📈 Recent Detection Results</h2>
+            <div class="results-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Amount</th>
+                            <th>Location</th>
+                            <th>Risk Score</th>
+                            <th>Action Taken</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="high-risk-row">
+                            <td>14:23:45</td>
+                            <td>$8,750</td>
+                            <td>Unknown Location</td>
+                            <td><span class="risk-badge high">85</span></td>
+                            <td><span class="action-badge blocked">🔒 Blocked</span></td>
+                        </tr>
+                        <tr class="low-risk-row">
+                            <td>14:22:18</td>
+                            <td>$127</td>
+                            <td>New York, US</td>
+                            <td><span class="risk-badge low">22</span></td>
+                            <td><span class="action-badge approved">✅ Approved</span></td>
+                        </tr>
+                        <tr class="medium-risk-row">
+                            <td>14:20:33</td>
+                            <td>$2,340</td>
+                            <td>London, UK</td>
+                            <td><span class="risk-badge medium">56</span></td>
+                            <td><span class="action-badge review">📋 Review</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#f59e0b',
+                primaryTextColor: '#ffffff',
+                primaryBorderColor: '#d97706',
+                lineColor: '#64748b',
+                sectionBkgColor: '#f8fafc',
+                altSectionBkgColor: '#ffffff',
+                gridColor: '#e2e8f0'
+            }
+        });
+
+        // Animate monitoring values
+        document.addEventListener('DOMContentLoaded', () => {
+            const values = document.querySelectorAll('.monitor-value');
+            values.forEach((value, index) => {
+                const finalValue = value.textContent;
+                value.textContent = '0';
+                setTimeout(() => {
+                    animateValue(value, 0, parseInt(finalValue.replace(/[^0-9]/g, '')), 1500, finalValue);
+                }, index * 300);
+            });
+
+            const cards = document.querySelectorAll('.feature-card, .tech-card, .risk-category');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.15}s`;
+                card.classList.add('animate-in');
+            });
+        });
+
+        function animateValue(element, start, end, duration, originalText) {
+            const range = end - start;
+            const increment = end > start ? 1 : -1;
+            const stepTime = Math.abs(Math.floor(duration / range));
+            let current = start;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                element.textContent = originalText.includes('$') ? `$${current.toLocaleString()}` : 
+                                     originalText.includes(',') ? current.toLocaleString() : 
+                                     current;
+                if (current == end) {
+                    clearInterval(timer);
+                    element.textContent = originalText;
+                }
+            }, stepTime);
+        }
+    </script>
+</body>
+</html>

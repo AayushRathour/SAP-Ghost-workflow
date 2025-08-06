@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📱 Voice-Back OTP Workflow</title>
+    <link rel="stylesheet" href="detail.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>📱 Voice-Back OTP Workflow</h1>
+        <p>Secure Voice Authentication & Biometric Verification</p>
+        <a href="index.html" class="back-button">← Back to Main Workflow</a>
+    </header>
+    
+    <main class="detail-container">
+        <!-- Overview Cards -->
+        <section class="overview-section">
+            <div class="feature-cards">
+                <div class="feature-card otp-card">
+                    <div class="card-icon">
+                        <div class="animated-box pulse-box"></div>
+                    </div>
+                    <h3>Voice Delivery</h3>
+                    <p>Secure OTP delivery through voice calls with TTS technology</p>
+                </div>
+                <div class="feature-card biometric-card">
+                    <div class="card-icon">
+                        <div class="animated-box glow-box"></div>
+                    </div>
+                    <h3>Biometric Validation</h3>
+                    <p>Advanced voice biometric matching for enhanced security</p>
+                </div>
+                <div class="feature-card secure-card">
+                    <div class="card-icon">
+                        <div class="animated-box wave-box"></div>
+                    </div>
+                    <h3>Multi-Factor Security</h3>
+                    <p>Combining OTP codes with voice pattern recognition</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workflow Diagram -->
+        <section class="diagram-section">
+            <h2>Voice OTP Process Flow</h2>
+            <div class="diagram-container">
+                <div class="mermaid">
+flowchart TD
+    A[OTP Request] --> B[Generate Code]
+    B --> C[Voice Delivery]
+    C --> D[User Voice Input]
+    D --> E[Voice Verification]
+    E --> F[Biometric Validation]
+    F --> G{Verification Result}
+    G -->|Match| H[Authentication Success]
+    G -->|No Match| I[Authentication Failed]
+    H --> J[Log Success]
+    I --> K[Log Failure]
+    J --> L[Grant Access]
+    K --> M[Security Alert]
+    
+    style A fill:#10b981,stroke:#047857,color:#fff
+    style B fill:#3b82f6,stroke:#1d4ed8,color:#fff
+    style C fill:#f59e0b,stroke:#d97706,color:#fff
+    style D fill:#8b5cf6,stroke:#7c3aed,color:#fff
+    style G fill:#ef4444,stroke:#dc2626,color:#fff
+    style H fill:#10b981,stroke:#047857,color:#fff
+    style I fill:#ef4444,stroke:#dc2626,color:#fff
+    style L fill:#06b6d4,stroke:#0891b2,color:#fff
+    style M fill:#f97316,stroke:#ea580c,color:#fff
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Features -->
+        <section class="security-section">
+            <h2>Security Features</h2>
+            <div class="security-grid">
+                <div class="security-feature">
+                    <div class="card-icon">
+                        <div class="animated-box pulse-box"></div>
+                    </div>
+                    <h4>Dynamic Code Generation</h4>
+                    <p>6-digit codes with 5-minute expiry and single-use policy</p>
+                    <div class="security-stats">
+                        <span>Expiry: 5 min</span>
+                        <span>Entropy: 1M combinations</span>
+                    </div>
+                </div>
+                
+                <div class="security-feature">
+                    <div class="card-icon">
+                        <div class="animated-box glow-box"></div>
+                    </div>
+                    <h4>Voice Biometric Matching</h4>
+                    <p>Advanced voice pattern analysis for user authentication</p>
+                    <div class="security-stats">
+                        <span>Accuracy: 96.7%</span>
+                        <span>FAR: 0.01%</span>
+                    </div>
+                </div>
+                
+                <div class="security-feature">
+                    <div class="card-icon">
+                        <div class="animated-box wave-box"></div>
+                    </div>
+                    <h4>Secure Delivery Channel</h4>
+                    <p>Encrypted voice calls with anti-recording protection</p>
+                    <div class="security-stats">
+                        <span>Encryption: AES-256</span>
+                        <span>Delivery: < 30s</span>
+                    </div>
+                </div>
+                
+                <div class="security-feature">
+                    <div class="card-icon">
+                        <div class="animated-box flash-box"></div>
+                    </div>
+                    <h4>Anti-Fraud Protection</h4>
+                    <p>Rate limiting and suspicious activity detection</p>
+                    <div class="security-stats">
+                        <span>Max Attempts: 3</span>
+                        <span>Cooldown: 15 min</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Quality Metrics -->
+        <section class="quality-section">
+            <h2>Voice Quality Metrics</h2>
+            <div class="quality-dashboard">
+                <div class="quality-chart">
+                    <canvas id="qualityChart" width="300" height="200"></canvas>
+                </div>
+                <div class="quality-metrics">
+                    <div class="metric-item">
+                        <div class="metric-label">Signal-to-Noise Ratio</div>
+                        <div class="metric-bar">
+                            <div class="metric-fill snr" style="width: 89%"></div>
+                        </div>
+                        <div class="metric-value">89 dB</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">Voice Clarity Score</div>
+                        <div class="metric-bar">
+                            <div class="metric-fill clarity" style="width: 94%"></div>
+                        </div>
+                        <div class="metric-value">94%</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">Biometric Confidence</div>
+                        <div class="metric-bar">
+                            <div class="metric-fill biometric" style="width: 92%"></div>
+                        </div>
+                        <div class="metric-value">92%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Implementation -->
+        <section class="technical-section">
+            <h2>🔬 Technical Implementation</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>🎤 Voice Processing</h4>
+                    <ul>
+                        <li>MFCC Feature Extraction</li>
+                        <li>Noise Reduction Algorithms</li>
+                        <li>Real-time Audio Analysis</li>
+                        <li>Voice Activity Detection</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <h4>🔐 Security Protocols</h4>
+                    <ul>
+                        <li>TLS 1.3 Encryption</li>
+                        <li>HMAC-SHA256 Validation</li>
+                        <li>JWT Token Management</li>
+                        <li>Rate Limiting & DDoS Protection</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <h4>⚡ Performance Stats</h4>
+                    <ul>
+                        <li>Response Time: < 2 seconds</li>
+                        <li>Success Rate: 98.3%</li>
+                        <li>Voice Match Accuracy: 96.7%</li>
+                        <li>Daily OTP Volume: 50K+</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Verification Log -->
+        <section class="results-section">
+            <h2>📈 Recent Verification Results</h2>
+            <div class="results-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Phone</th>
+                            <th>Voice Match</th>
+                            <th>OTP Status</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="success-row">
+                            <td>14:25:33</td>
+                            <td>***-***-1234</td>
+                            <td>96.7%</td>
+                            <td><span class="otp-badge valid">✅ Valid</span></td>
+                            <td><span class="result-badge success">✅ Success</span></td>
+                        </tr>
+                        <tr class="failed-row">
+                            <td>14:23:15</td>
+                            <td>***-***-5678</td>
+                            <td>34.2%</td>
+                            <td><span class="otp-badge valid">✅ Valid</span></td>
+                            <td><span class="result-badge failed">❌ Voice Mismatch</span></td>
+                        </tr>
+                        <tr class="expired-row">
+                            <td>14:20:45</td>
+                            <td>***-***-9012</td>
+                            <td>-</td>
+                            <td><span class="otp-badge expired">⏰ Expired</span></td>
+                            <td><span class="result-badge expired">⏰ Timeout</span></td>
+                        </tr>
+                        <tr class="success-row">
+                            <td>14:18:22</td>
+                            <td>***-***-3456</td>
+                            <td>94.1%</td>
+                            <td><span class="otp-badge valid">✅ Valid</span></td>
+                            <td><span class="result-badge success">✅ Success</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#10b981',
+                primaryTextColor: '#ffffff',
+                primaryBorderColor: '#047857',
+                lineColor: '#64748b',
+                sectionBkgColor: '#f8fafc',
+                altSectionBkgColor: '#ffffff',
+                gridColor: '#e2e8f0'
+            }
+        });
+
+        // Animate quality metrics
+        document.addEventListener('DOMContentLoaded', () => {
+            const metrics = document.querySelectorAll('.metric-fill');
+            metrics.forEach((metric, index) => {
+                setTimeout(() => {
+                    const width = metric.style.width;
+                    metric.style.width = '0%';
+                    setTimeout(() => {
+                        metric.style.transition = 'width 2s ease-in-out';
+                        metric.style.width = width;
+                    }, 100);
+                }, index * 300);
+            });
+
+            // Animate security features
+            const features = document.querySelectorAll('.security-feature');
+            features.forEach((feature, index) => {
+                feature.style.animationDelay = `${index * 0.2}s`;
+                feature.classList.add('animate-in');
+            });
+
+            const cards = document.querySelectorAll('.feature-card, .tech-card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.2}s`;
+                card.classList.add('animate-in');
+            });
+        });
+    </script>
+</body>
+</html>

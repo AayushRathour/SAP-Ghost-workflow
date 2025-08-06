@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHOST AI - Project Workflow</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>GHOST AI Security Platform</h1>
+        <p>An Interactive Project Workflow Visualization</p>
+    </header>
+    <main id="workflow-container">
+        <!-- System Architecture -->
+        <div class="workflow-section" id="system-architecture">
+            <div class="section-header">
+                <h2>System Architecture Flow</h2>
+            </div>
+            
+            <!-- Main Workflow Diagram -->
+            <div class="workflow-diagram">
+                <div class="workflow-row">
+                    <div class="workflow-node start-node" id="user-access">
+                        <div class="node-content">
+                            <div class="node-icon-box pulse-box"></div>
+                            <h3>User Access</h3>
+                            <p>Entry Point</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workflow-arrow">↓</div>
+                
+                <div class="workflow-row">
+                    <div class="workflow-node decision-node" id="auth-status">
+                        <div class="node-content">
+                            <div class="node-icon-box glow-box"></div>
+                            <h3>Authentication Check</h3>
+                            <p>Verify User Status</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workflow-split">
+                    <div class="split-arrow left">↙</div>
+                    <div class="split-arrow right">↘</div>
+                </div>
+                
+                <div class="workflow-row split-row">
+                    <div class="workflow-node page-node" id="login-page">
+                        <div class="node-content">
+                            <div class="node-icon-box wave-box"></div>
+                            <h3>Login/Register</h3>
+                            <p>Authentication Page</p>
+                        </div>
+                    </div>
+                    <div class="workflow-node page-node" id="dashboard">
+                        <div class="node-content">
+                            <div class="node-icon-box flash-box"></div>
+                            <h3>Dashboard</h3>
+                            <p>Main Interface</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workflow-arrow merge-arrow">↓</div>
+                
+                <div class="workflow-row">
+                    <div class="section-title">
+                        <h3>Security Features</h3>
+                    </div>
+                </div>
+                
+                <div class="workflow-row features-row">
+                    <div class="workflow-node feature-node deepfake-feature" id="deepfake">
+                        <div class="node-content">
+                            <div class="node-icon-box pulse-box"></div>
+                            <h3>Deepfake Detection</h3>
+                            <p>AI Video Analysis</p>
+                        </div>
+                    </div>
+                    <div class="workflow-node feature-node voice-feature" id="voice-clone">
+                        <div class="node-content">
+                            <div class="node-icon-box glow-box"></div>
+                            <h3>Voice Clone Protection</h3>
+                            <p>Audio Authentication</p>
+                        </div>
+                    </div>
+                    <div class="workflow-node feature-node fraud-feature" id="fraud">
+                        <div class="node-content">
+                            <div class="node-icon-box wave-box"></div>
+                            <h3>Fraud Detection</h3>
+                            <p>Pattern Analysis</p>
+                        </div>
+                    </div>
+                    <div class="workflow-node feature-node otp-feature" id="otp">
+                        <div class="node-content">
+                            <div class="node-icon-box flash-box"></div>
+                            <h3>Voice-Back OTP</h3>
+                            <p>Secure Verification</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workflow-arrow">↓</div>
+                
+                <div class="workflow-row final-row">
+                    <div class="workflow-node process-node" id="history-logging">
+                        <div class="node-content">
+                            <div class="node-icon-box pulse-box"></div>
+                            <h3>History Logging</h3>
+                            <p>Activity Tracking</p>
+                        </div>
+                    </div>
+                    <div class="workflow-node process-node" id="reports">
+                        <div class="node-content">
+                            <div class="node-icon-box glow-box"></div>
+                            <h3>Comprehensive Reports</h3>
+                            <p>Analytics Dashboard</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

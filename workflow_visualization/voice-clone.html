@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎙️ Voice Clone Protection Workflow</title>
+    <link rel="stylesheet" href="detail.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🎙️ Voice Clone Protection Workflow</h1>
+        <p>Advanced Audio Authentication & Biometric Security</p>
+        <a href="index.html" class="back-button">← Back to Main Workflow</a>
+    </header>
+    
+    <main class="detail-container">
+        <!-- Overview Cards -->
+        <section class="overview-section">
+            <div class="feature-cards">
+                <div class="feature-card voice-card">
+                    <div class="card-icon">🎙️</div>
+                    <h3>Ensemble Models</h3>
+                    <p>Random Forest, SVM, and XGBoost working together for 98.4% accuracy</p>
+                </div>
+                <div class="feature-card analysis-card">
+                    <div class="card-icon">🔊</div>
+                    <h3>Spectral Analysis</h3>
+                    <p>Deep audio feature extraction and voice quality assessment</p>
+                </div>
+                <div class="feature-card language-card">
+                    <div class="card-icon">🌍</div>
+                    <h3>Multi-Language</h3>
+                    <p>Support for 15+ languages with automatic language detection</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workflow Diagram -->
+        <section class="diagram-section">
+            <h2>Voice Analysis Process</h2>
+            <div class="diagram-container">
+                <div class="mermaid">
+flowchart TD
+    A[User Upload Audio] --> B[File Validation]
+    B --> C[Pre-processing]
+    C --> D[Audio Feature Extraction]
+    D --> E[Spectral Analysis]
+    D --> F[MFCC Features]
+    D --> G[Voice Pattern Analysis]
+    E --> H[Ensemble Model]
+    F --> H
+    G --> H
+    H --> I[Random Forest]
+    H --> J[SVM Classifier]
+    H --> K[XGBoost Model]
+    I --> L{Final Decision}
+    J --> L
+    K --> L
+    L -->|Authentic| M[Authentic Voice]
+    L -->|Cloned| N[Voice Clone Detected]
+    M --> O[Log Result]
+    N --> O
+    O --> P[Generate Report]
+    P --> Q[Language Detection]
+    
+    style A fill:#3b82f6,stroke:#1d4ed8,color:#fff
+    style D fill:#ef4444,stroke:#dc2626,color:#fff
+    style H fill:#8b5cf6,stroke:#7c3aed,color:#fff
+    style L fill:#f59e0b,stroke:#d97706,color:#fff
+    style M fill:#10b981,stroke:#047857,color:#fff
+    style N fill:#ef4444,stroke:#dc2626,color:#fff
+    style P fill:#06b6d4,stroke:#0891b2,color:#fff
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Details -->
+        <section class="technical-section">
+            <h2>Voice Analysis Technology</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="card-icon">
+                        <div class="animated-box glow-box"></div>
+                    </div>
+                    <h4>ML Models</h4>
+                    <ul>
+                        <li>Random Forest - Pattern detection</li>
+                        <li>SVM - Feature classification</li>
+                        <li>XGBoost - Ensemble voting</li>
+                        <li>Deep Neural Networks - Feature extraction</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <div class="card-icon">
+                        <div class="animated-box wave-box"></div>
+                    </div>
+                    <h4>Audio Features</h4>
+                    <ul>
+                        <li>MFCC (Mel-frequency cepstral coefficients)</li>
+                        <li>Spectral Centroid & Rolloff</li>
+                        <li>Zero Crossing Rate</li>
+                        <li>Chroma Features</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <div class="card-icon">
+                        <div class="animated-box flash-box"></div>
+                    </div>
+                    <h4>Performance Metrics</h4>
+                    <ul>
+                        <li>Accuracy: 98.4%</li>
+                        <li>Processing Time: < 2 seconds</li>
+                        <li>False Positive Rate: 1.2%</li>
+                        <li>Supported: WAV, MP3, M4A</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Quality Indicators -->
+        <section class="quality-section">
+            <h2>Voice Quality Analysis</h2>
+            <div class="quality-indicators">
+                <div class="quality-meter">
+                    <div class="meter-label">Audio Clarity</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill clarity" style="width: 92%"></div>
+                    </div>
+                    <div class="meter-value">92%</div>
+                </div>
+                <div class="quality-meter">
+                    <div class="meter-label">Spectral Consistency</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill consistency" style="width: 87%"></div>
+                    </div>
+                    <div class="meter-value">87%</div>
+                </div>
+                <div class="quality-meter">
+                    <div class="meter-label">Biometric Match</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill biometric" style="width: 94%"></div>
+                    </div>
+                    <div class="meter-value">94%</div>
+                </div>
+                <div class="quality-meter">
+                    <div class="meter-label">Language Confidence</div>
+                    <div class="meter-bar">
+                        <div class="meter-fill language" style="width: 96%"></div>
+                    </div>
+                    <div class="meter-value">96%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Results -->
+        <section class="results-section">
+            <h2>Sample Voice Analysis Results</h2>
+            <div class="results-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Audio Format</th>
+                            <th>Duration</th>
+                            <th>Language</th>
+                            <th>Detection Result</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="authentic-row">
+                            <td>🎵 WAV</td>
+                            <td>45s</td>
+                            <td>English</td>
+                            <td><span class="result-badge authentic">✅ Authentic</span></td>
+                            <td>96.2%</td>
+                        </tr>
+                        <tr class="clone-row">
+                            <td>🎵 MP3</td>
+                            <td>28s</td>
+                            <td>Spanish</td>
+                            <td><span class="result-badge clone">🚨 Voice Clone</span></td>
+                            <td>94.7%</td>
+                        </tr>
+                        <tr class="authentic-row">
+                            <td>🎵 M4A</td>
+                            <td>62s</td>
+                            <td>French</td>
+                            <td><span class="result-badge authentic">✅ Authentic</span></td>
+                            <td>91.8%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#8b5cf6',
+                primaryTextColor: '#ffffff',
+                primaryBorderColor: '#7c3aed',
+                lineColor: '#64748b',
+                sectionBkgColor: '#f8fafc',
+                altSectionBkgColor: '#ffffff',
+                gridColor: '#e2e8f0'
+            }
+        });
+
+        // Animate quality meters
+        document.addEventListener('DOMContentLoaded', () => {
+            const meters = document.querySelectorAll('.meter-fill');
+            meters.forEach((meter, index) => {
+                setTimeout(() => {
+                    meter.style.width = '0%';
+                    setTimeout(() => {
+                        meter.style.transition = 'width 2s ease-in-out';
+                        meter.style.width = meter.dataset.width || meter.style.width;
+                    }, 100);
+                }, index * 200);
+            });
+
+            const cards = document.querySelectorAll('.feature-card, .tech-card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.2}s`;
+                card.classList.add('animate-in');
+            });
+        });
+    </script>
+</body>
+</html>

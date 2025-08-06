@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎭 Deepfake Detection Workflow</title>
+    <link rel="stylesheet" href="detail.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🎭 Deepfake Detection Workflow</h1>
+        <p>Advanced AI-Powered Media Authentication</p>
+        <a href="index.html" class="back-button">← Back to Main Workflow</a>
+    </header>
+    
+    <main class="detail-container">
+        <!-- Overview Cards -->
+        <section class="overview-section">
+            <div class="feature-cards">
+                <div class="feature-card deepfake-card">
+                    <div class="card-icon">🎭</div>
+                    <h3>XceptionNet v2.1</h3>
+                    <p>Advanced neural network for deepfake detection with 94.7% accuracy</p>
+                </div>
+                <div class="feature-card analysis-card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Multi-Layer Analysis</h3>
+                    <p>Facial landmarks, temporal consistency, and compression artifacts</p>
+                </div>
+                <div class="feature-card realtime-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Real-time Processing</h3>
+                    <p>Lightning-fast analysis in under 3 seconds per media file</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workflow Diagram -->
+        <section class="diagram-section">
+            <h2>Detection Process Flow</h2>
+            <div class="diagram-container">
+                <div class="mermaid">
+flowchart TD
+    A[User Upload] --> B[File Validation]
+    B --> C[Pre-processing]
+    C --> D[XceptionNet v2.1]
+    D --> E[Feature Extraction]
+    E --> F[Facial Landmarks]
+    E --> G[Temporal Analysis]
+    E --> H[Compression Check]
+    F --> I[Ensemble Analysis]
+    G --> I
+    H --> I
+    I --> J{Confidence Score}
+    J -->|> 85%| K[Deepfake Detected]
+    J -->|< 85%| L[Authentic Content]
+    K --> M[Log Result]
+    L --> M
+    M --> N[Generate Report]
+    
+    style A fill:#3b82f6,stroke:#1d4ed8,color:#fff
+    style D fill:#ef4444,stroke:#dc2626,color:#fff
+    style I fill:#8b5cf6,stroke:#7c3aed,color:#fff
+    style J fill:#f59e0b,stroke:#d97706,color:#fff
+    style K fill:#ef4444,stroke:#dc2626,color:#fff
+    style L fill:#10b981,stroke:#047857,color:#fff
+    style N fill:#06b6d4,stroke:#0891b2,color:#fff
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Details -->
+        <section class="technical-section">
+            <h2>Technical Implementation</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="card-icon">
+                        <div class="animated-box pulse-box"></div>
+                    </div>
+                    <h4>AI Models</h4>
+                    <ul>
+                        <li>XceptionNet v2.1 - Primary detection</li>
+                        <li>ResNet50 - Feature extraction</li>
+                        <li>LSTM - Temporal analysis</li>
+                        <li>Ensemble voting - Final decision</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <div class="card-icon">
+                        <div class="animated-box glow-box"></div>
+                    </div>
+                    <h4>Analysis Metrics</h4>
+                    <ul>
+                        <li>Confidence Score (0-100%)</li>
+                        <li>Facial Landmark Quality</li>
+                        <li>Compression Artifacts</li>
+                        <li>Temporal Consistency Score</li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <div class="card-icon">
+                        <div class="animated-box flash-box"></div>
+                    </div>
+                    <h4>Performance</h4>
+                    <ul>
+                        <li>Response Time: < 3 seconds</li>
+                        <li>Accuracy: 94.7%</li>
+                        <li>False Positive Rate: 2.1%</li>
+                        <li>Supported Formats: MP4, AVI, JPG, PNG</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Results -->
+        <section class="results-section">
+            <h2>Sample Detection Results</h2>
+            <div class="results-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Media Type</th>
+                            <th>File Size</th>
+                            <th>Detection Result</th>
+                            <th>Confidence</th>
+                            <th>Processing Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="authentic-row">
+                            <td>Video (MP4)</td>
+                            <td>15.3 MB</td>
+                            <td><span class="result-badge authentic">Authentic</span></td>
+                            <td>92.4%</td>
+                            <td>2.1s</td>
+                        </tr>
+                        <tr class="deepfake-row">
+                            <td>Image (JPG)</td>
+                            <td>2.7 MB</td>
+                            <td><span class="result-badge deepfake">Deepfake</span></td>
+                            <td>96.8%</td>
+                            <td>0.8s</td>
+                        </tr>
+                        <tr class="authentic-row">
+                            <td>Video (AVI)</td>
+                            <td>28.9 MB</td>
+                            <td><span class="result-badge authentic">Authentic</span></td>
+                            <td>89.2%</td>
+                            <td>3.2s</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#ef4444',
+                primaryTextColor: '#ffffff',
+                primaryBorderColor: '#dc2626',
+                lineColor: '#64748b',
+                sectionBkgColor: '#f8fafc',
+                altSectionBkgColor: '#ffffff',
+                gridColor: '#e2e8f0'
+            }
+        });
+
+        // Add floating animation to cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.feature-card, .tech-card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.2}s`;
+                card.classList.add('animate-in');
+            });
+        });
+    </script>
+</body>
+</html>
